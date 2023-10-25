@@ -1,4 +1,3 @@
-<img src="https://i.ibb.co/fN45d1v/the-blowup-x-Bq-M6cfg-P4-U-unsplash-1.jpg" alt="mailbox" border="0">
 
 Imagine a bustling post office, a place where people from all walks of life gather to send and receive their most important parcels, messages, and information. In the world of data storage, SusDB architecture resembles this iconic post office, operating with a similar philosophy and efficiency. Let's explore this metaphor and understand how SusDB manages data with the precision of a well-organized post office.
 
