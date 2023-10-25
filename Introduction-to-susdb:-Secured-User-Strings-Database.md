@@ -1,4 +1,3 @@
-**Introduction to `susdb`: Secured User Strings Database**
 
 In the digital age, the secure storage and management of user data are paramount. Web applications, mobile apps, and various online services often require a reliable solution for handling user-specific information, including authentication strings, account recovery data, and user preferences. `susdb` (Secured User Strings Database) is a purpose-built database system that simplifies the secure storage of user data, making it a valuable tool for developers and organizations seeking a straightforward yet robust solution.
 
