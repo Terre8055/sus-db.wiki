@@ -1,1 +1,1 @@
-Welcome to the sus-db wiki!
+Welcome to the Auth1n wiki!
